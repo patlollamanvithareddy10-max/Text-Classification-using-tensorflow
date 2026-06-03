@@ -1,0 +1,5 @@
+venv/
+venvapp/
+__pycache__/
+*.pyc
+.vscode/

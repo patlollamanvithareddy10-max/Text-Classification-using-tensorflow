@@ -1,0 +1,6 @@
+numpy
+tensorflow
+tensorflow-hub
+tensorflow-datasets
+flask
+flask-cors
